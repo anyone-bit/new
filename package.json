@@ -1,0 +1,9 @@
+{
+  "name": "traveloop",
+  "version": "1.0.0",
+  "scripts": {
+    "start:backend": "cd backend && node server.js",
+    "start:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  }
+}
